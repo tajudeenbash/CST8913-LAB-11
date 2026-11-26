@@ -1,4 +1,6 @@
 # Week 11 — Tailwind Traders Application Migration Lab
+## NAME: BASHIRU TAJUDEEN 
+## STUDENT NUMBER : 041289261
 
 **Organization:** Tailwind Traders  
 **Assignment:** Week 11 — Application Migration Lab  
